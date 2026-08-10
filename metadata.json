@@ -1,0 +1,6 @@
+{
+  "name": "Demopocrisy Research Repository",
+  "description": "An academic and legal research portal examining procedural justice, court case timelines, network analysis metrics, and institutional reform proposals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
